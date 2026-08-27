@@ -3,7 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Discord Advertising Hub</title>
+
+<title>GitHub Hangout</title>
 
 <style>
 * {
@@ -13,10 +14,13 @@
     font-family: Arial, Helvetica, sans-serif;
 }
 
+html {
+    scroll-behavior: smooth;
+}
+
 body {
-    background: #0b0d12;
+    background: #0b0d10;
     color: white;
-    min-height: 100vh;
 }
 
 /* NAVBAR */
@@ -26,24 +30,24 @@ nav {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    background: #11141c;
-    border-bottom: 1px solid #252936;
+    background: #111418;
+    border-bottom: 1px solid #24282f;
     position: sticky;
     top: 0;
-    z-index: 10;
+    z-index: 100;
 }
 
 .logo {
-    font-size: 24px;
+    font-size: 23px;
     font-weight: 800;
 }
 
 .logo span {
-    color: #5865f2;
+    color: #58a6ff;
 }
 
 nav a {
-    color: #aaa;
+    color: #a8adb7;
     text-decoration: none;
     margin-left: 25px;
     transition: 0.2s;
@@ -55,14 +59,15 @@ nav a:hover {
 
 /* HERO */
 .hero {
-    min-height: 620px;
+    min-height: 650px;
     display: flex;
-    align-items: center;
     justify-content: center;
+    align-items: center;
     text-align: center;
-    padding: 60px 20px;
+    padding: 70px 20px;
+
     background:
-        radial-gradient(circle at center, #20275c 0%, #10121a 35%, #0b0d12 70%);
+        radial-gradient(circle at center, #17243a 0%, #0d1117 38%, #0b0d10 75%);
 }
 
 .hero-content {
@@ -71,26 +76,28 @@ nav a:hover {
 
 .badge {
     display: inline-block;
-    padding: 8px 16px;
-    background: #191d2b;
-    border: 1px solid #30364b;
+    padding: 8px 17px;
     border-radius: 30px;
-    color: #8f9cff;
+
+    background: #151b23;
+    border: 1px solid #303944;
+
+    color: #58a6ff;
     margin-bottom: 25px;
 }
 
 h1 {
-    font-size: clamp(45px, 8vw, 85px);
+    font-size: clamp(45px, 8vw, 82px);
     line-height: 1;
     margin-bottom: 25px;
 }
 
 h1 span {
-    color: #5865f2;
+    color: #58a6ff;
 }
 
 .hero p {
-    color: #aeb3c0;
+    color: #9da4af;
     font-size: 19px;
     line-height: 1.6;
     margin-bottom: 35px;
@@ -113,27 +120,27 @@ h1 span {
 }
 
 .primary {
-    background: #5865f2;
+    background: #238636;
     color: white;
 }
 
 .primary:hover {
-    background: #4752c4;
+    background: #2ea043;
     transform: translateY(-3px);
 }
 
 .secondary {
-    background: #191d26;
+    background: #161b22;
+    border: 1px solid #30363d;
     color: white;
-    border: 1px solid #303541;
 }
 
 .secondary:hover {
-    background: #242936;
+    background: #21262d;
     transform: translateY(-3px);
 }
 
-/* SECTION */
+/* SECTIONS */
 section {
     padding: 80px 8%;
 }
@@ -149,21 +156,22 @@ section {
 }
 
 .section-title p {
-    color: #8d93a2;
+    color: #8b949e;
 }
 
 /* CARDS */
 .cards {
+    max-width: 1100px;
+    margin: auto;
+
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 22px;
-    max-width: 1100px;
-    margin: auto;
 }
 
 .card {
-    background: #11141c;
-    border: 1px solid #252936;
+    background: #11161c;
+    border: 1px solid #262d35;
     padding: 30px;
     border-radius: 16px;
     transition: 0.25s;
@@ -171,11 +179,11 @@ section {
 
 .card:hover {
     transform: translateY(-7px);
-    border-color: #5865f2;
+    border-color: #58a6ff;
 }
 
 .icon {
-    font-size: 35px;
+    font-size: 36px;
     margin-bottom: 18px;
 }
 
@@ -184,53 +192,55 @@ section {
 }
 
 .card p {
-    color: #9298a7;
+    color: #8b949e;
     line-height: 1.6;
 }
 
-/* ADVERTISE */
-.advertise {
-    background: #10131b;
+/* COMMUNITY */
+.community {
+    background: #0f1318;
 }
 
-.ad-box {
+.community-box {
     max-width: 850px;
     margin: auto;
+
     text-align: center;
-    padding: 55px 30px;
+
+    padding: 60px 30px;
+
     border-radius: 20px;
-    background: linear-gradient(145deg, #161a27, #0e1017);
-    border: 1px solid #2b3040;
+
+    background: linear-gradient(145deg, #151b22, #0d1117);
+
+    border: 1px solid #29313a;
 }
 
-.ad-box h2 {
+.community-box h2 {
     font-size: 40px;
     margin-bottom: 15px;
 }
 
-.ad-box p {
-    color: #969cab;
+.community-box p {
+    color: #8b949e;
     line-height: 1.6;
-    margin-bottom: 25px;
+    margin-bottom: 28px;
 }
 
 /* FOOTER */
 footer {
     text-align: center;
     padding: 30px;
-    color: #666c7a;
-    border-top: 1px solid #20232c;
+    color: #6e7681;
+    border-top: 1px solid #21262d;
 }
 
 footer span {
-    color: #5865f2;
+    color: #58a6ff;
 }
 
 /* MOBILE */
 @media (max-width: 800px) {
-    .cards {
-        grid-template-columns: 1fr;
-    }
 
     nav {
         padding: 0 5%;
@@ -238,6 +248,10 @@ footer span {
 
     nav div:last-child {
         display: none;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
     }
 
     section {
@@ -249,113 +263,160 @@ footer span {
 
 <body>
 
+<!-- NAVBAR -->
 <nav>
-    <div class="logo">Discord<span>Ads</span></div>
+
+    <div class="logo">
+        GitHub<span>Hangout</span>
+    </div>
 
     <div>
         <a href="#home">Home</a>
         <a href="#features">Features</a>
-        <a href="#advertise">Advertise</a>
+        <a href="#community">Community</a>
     </div>
+
 </nav>
+
 
 <!-- HERO -->
 <section class="hero" id="home">
+
     <div class="hero-content">
 
-        <div class="badge">🚀 Grow Your Discord Community</div>
+        <div class="badge">
+            💻 GitHub • Scripting • Development
+        </div>
 
         <h1>
-            Discover.<br>
-            <span>Advertise.</span>
-            Grow.
+            Welcome to<br>
+            <span>GitHub Hangout</span>
         </h1>
 
         <p>
-            A place to discover awesome Discord communities,
-            promote your server and connect with new members.
+            A community for developers, scripters and GitHub
+            enthusiasts. Share projects, discuss code, learn,
+            collaborate and hang out.
         </p>
 
         <div class="buttons">
-            <a class="btn primary"
-               href="https://discord.gg/QqHhNxvqw7"
-               target="_blank">
+
+            <a
+                class="btn primary"
+                href="https://discord.gg/QqHhNxvqw7"
+                target="_blank"
+            >
                 💬 Join Discord
             </a>
 
-            <a class="btn secondary" href="#advertise">
-                📢 Advertise Your Server
+            <a
+                class="btn secondary"
+                href="#features"
+            >
+                🔎 Explore
             </a>
+
         </div>
 
     </div>
+
 </section>
+
 
 <!-- FEATURES -->
 <section id="features">
 
     <div class="section-title">
-        <h2>Why Join Us?</h2>
-        <p>Everything you need to discover and promote communities.</p>
+
+        <h2>What We Do</h2>
+
+        <p>
+            More than just a Discord server.
+        </p>
+
     </div>
+
 
     <div class="cards">
 
         <div class="card">
-            <div class="icon">📢</div>
-            <h3>Server Advertising</h3>
+
+            <div class="icon">🐙</div>
+
+            <h3>GitHub</h3>
+
             <p>
-                Promote your Discord server and get your community
-                in front of new potential members.
+                Share repositories, discover projects,
+                exchange ideas and talk about everything
+                GitHub.
             </p>
+
         </div>
 
-        <div class="card">
-            <div class="icon">🌎</div>
-            <h3>Discover Communities</h3>
-            <p>
-                Find gaming, development, social, creator and
-                many other Discord communities.
-            </p>
-        </div>
 
         <div class="card">
-            <div class="icon">⚡</div>
-            <h3>Fast Growth</h3>
+
+            <div class="icon">💻</div>
+
+            <h3>Scripting</h3>
+
             <p>
-                Get your server noticed and connect with people
-                who are actually interested in your community.
+                Discuss scripting, programming, automation,
+                tools and development techniques.
             </p>
+
+        </div>
+
+
+        <div class="card">
+
+            <div class="icon">🤝</div>
+
+            <h3>Community</h3>
+
+            <p>
+                Meet developers, collaborate on projects,
+                ask questions and simply hang out.
+            </p>
+
         </div>
 
     </div>
 
 </section>
 
-<!-- ADVERTISE -->
-<section class="advertise" id="advertise">
 
-    <div class="ad-box">
+<!-- COMMUNITY -->
+<section class="community" id="community">
 
-        <h2>Want to Advertise?</h2>
+    <div class="community-box">
+
+        <h2>Join the Community</h2>
 
         <p>
-            Join our Discord server and submit your server
-            for advertising. Get your community discovered.
+            Whether you're experienced with GitHub or just
+            getting started, you're welcome here.
         </p>
 
-        <a class="btn primary"
-           href="https://discord.gg/QqHhNxvqw7"
-           target="_blank">
-            📢 Advertise Now
+        <a
+            class="btn primary"
+            href="https://discord.gg/QqHhNxvqw7"
+            target="_blank"
+        >
+            🚀 Join GitHub Hangout
         </a>
 
     </div>
 
 </section>
 
+
+<!-- FOOTER -->
 <footer>
-    © 2026 <span>DiscordAds</span> • Community Advertising Hub
+
+    © 2026 <span>GitHub Hangout</span>
+    • Discussions, Scripting & More
+
 </footer>
 
 </body>
