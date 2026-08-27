@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Discord Advertising Hub</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background: #0b0d12;
+    color: white;
+    min-height: 100vh;
+}
+
+/* NAVBAR */
+nav {
+    height: 70px;
+    padding: 0 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #11141c;
+    border-bottom: 1px solid #252936;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: 800;
+}
+
+.logo span {
+    color: #5865f2;
+}
+
+nav a {
+    color: #aaa;
+    text-decoration: none;
+    margin-left: 25px;
+    transition: 0.2s;
+}
+
+nav a:hover {
+    color: white;
+}
+
+/* HERO */
+.hero {
+    min-height: 620px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 60px 20px;
+    background:
+        radial-gradient(circle at center, #20275c 0%, #10121a 35%, #0b0d12 70%);
+}
+
+.hero-content {
+    max-width: 850px;
+}
+
+.badge {
+    display: inline-block;
+    padding: 8px 16px;
+    background: #191d2b;
+    border: 1px solid #30364b;
+    border-radius: 30px;
+    color: #8f9cff;
+    margin-bottom: 25px;
+}
+
+h1 {
+    font-size: clamp(45px, 8vw, 85px);
+    line-height: 1;
+    margin-bottom: 25px;
+}
+
+h1 span {
+    color: #5865f2;
+}
+
+.hero p {
+    color: #aeb3c0;
+    font-size: 19px;
+    line-height: 1.6;
+    margin-bottom: 35px;
+}
+
+/* BUTTONS */
+.buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    padding: 15px 28px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.25s;
+}
+
+.primary {
+    background: #5865f2;
+    color: white;
+}
+
+.primary:hover {
+    background: #4752c4;
+    transform: translateY(-3px);
+}
+
+.secondary {
+    background: #191d26;
+    color: white;
+    border: 1px solid #303541;
+}
+
+.secondary:hover {
+    background: #242936;
+    transform: translateY(-3px);
+}
+
+/* SECTION */
+section {
+    padding: 80px 8%;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-title h2 {
+    font-size: 38px;
+    margin-bottom: 10px;
+}
+
+.section-title p {
+    color: #8d93a2;
+}
+
+/* CARDS */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.card {
+    background: #11141c;
+    border: 1px solid #252936;
+    padding: 30px;
+    border-radius: 16px;
+    transition: 0.25s;
+}
+
+.card:hover {
+    transform: translateY(-7px);
+    border-color: #5865f2;
+}
+
+.icon {
+    font-size: 35px;
+    margin-bottom: 18px;
+}
+
+.card h3 {
+    margin-bottom: 12px;
+}
+
+.card p {
+    color: #9298a7;
+    line-height: 1.6;
+}
+
+/* ADVERTISE */
+.advertise {
+    background: #10131b;
+}
+
+.ad-box {
+    max-width: 850px;
+    margin: auto;
+    text-align: center;
+    padding: 55px 30px;
+    border-radius: 20px;
+    background: linear-gradient(145deg, #161a27, #0e1017);
+    border: 1px solid #2b3040;
+}
+
+.ad-box h2 {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.ad-box p {
+    color: #969cab;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 30px;
+    color: #666c7a;
+    border-top: 1px solid #20232c;
+}
+
+footer span {
+    color: #5865f2;
+}
+
+/* MOBILE */
+@media (max-width: 800px) {
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    nav {
+        padding: 0 5%;
+    }
+
+    nav div:last-child {
+        display: none;
+    }
+
+    section {
+        padding: 60px 5%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <div class="logo">Discord<span>Ads</span></div>
+
+    <div>
+        <a href="#home">Home</a>
+        <a href="#features">Features</a>
+        <a href="#advertise">Advertise</a>
+    </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="home">
+    <div class="hero-content">
+
+        <div class="badge">🚀 Grow Your Discord Community</div>
+
+        <h1>
+            Discover.<br>
+            <span>Advertise.</span>
+            Grow.
+        </h1>
+
+        <p>
+            A place to discover awesome Discord communities,
+            promote your server and connect with new members.
+        </p>
+
+        <div class="buttons">
+            <a class="btn primary"
+               href="https://discord.gg/QqHhNxvqw7"
+               target="_blank">
+                💬 Join Discord
+            </a>
+
+            <a class="btn secondary" href="#advertise">
+                📢 Advertise Your Server
+            </a>
+        </div>
+
+    </div>
+</section>
+
+<!-- FEATURES -->
+<section id="features">
+
+    <div class="section-title">
+        <h2>Why Join Us?</h2>
+        <p>Everything you need to discover and promote communities.</p>
+    </div>
+
+    <div class="cards">
+
+        <div class="card">
+            <div class="icon">📢</div>
+            <h3>Server Advertising</h3>
+            <p>
+                Promote your Discord server and get your community
+                in front of new potential members.
+            </p>
+        </div>
+
+        <div class="card">
+            <div class="icon">🌎</div>
+            <h3>Discover Communities</h3>
+            <p>
+                Find gaming, development, social, creator and
+                many other Discord communities.
+            </p>
+        </div>
+
+        <div class="card">
+            <div class="icon">⚡</div>
+            <h3>Fast Growth</h3>
+            <p>
+                Get your server noticed and connect with people
+                who are actually interested in your community.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ADVERTISE -->
+<section class="advertise" id="advertise">
+
+    <div class="ad-box">
+
+        <h2>Want to Advertise?</h2>
+
+        <p>
+            Join our Discord server and submit your server
+            for advertising. Get your community discovered.
+        </p>
+
+        <a class="btn primary"
+           href="https://discord.gg/QqHhNxvqw7"
+           target="_blank">
+            📢 Advertise Now
+        </a>
+
+    </div>
+
+</section>
+
+<footer>
+    © 2026 <span>DiscordAds</span> • Community Advertising Hub
+</footer>
+
+</body>
+</html>
